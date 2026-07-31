@@ -1,0 +1,45 @@
+{
+  "brand": "TransitAI Docs",
+  "groups": [
+    {
+      "title": "Codex【ChatGPT】",
+      "items": [
+        {
+          "slug": "overview",
+          "title": "Windows 安装codex",
+          "file": "content.md"
+        },
+        {
+          "slug": "markdown-writing",
+          "title": "Mac 安装codex",
+          "file": "docs/markdown-writing.md"
+        }
+      ]
+    },
+    {
+      "title": "CC【Claude Codex】",
+      "items": [
+        {
+          "slug": "customization",
+          "title": "Windows 安装 claude",
+          "file": "docs/customization.md"
+        },
+        {
+          "slug": "deployment",
+          "title": "Mac 安装claude",
+          "file": "docs/deployment.md"
+        }
+      ]
+    },
+    {
+      "title": "生图教程",
+      "items": [
+        {
+          "slug": "createimage",
+          "title": "codex【ChatGPT】生图配置",
+          "file": "docs/createimage.md"
+        }
+      ]
+    }
+  ]
+}

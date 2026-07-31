@@ -1,0 +1,17 @@
+# Local secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.ppk
+id_rsa
+id_ed25519
+
+# Dependencies and generated logs
+node_modules/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
