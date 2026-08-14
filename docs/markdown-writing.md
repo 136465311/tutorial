@@ -51,9 +51,10 @@ product: Codex 安装教程
 > 1.修改config.toml
 > 复制下面的代码：在 终端   粘贴   回车  即可！
 
-```toml
 cp ~/.codex/config.toml ~/.codex/config.toml.bak
 mkdir -p ~/.codex && cat > ~/.codex/config.toml << 'EOF'
+
+```toml
 model_provider = "OpenAI"
 model = "gpt-5.6-sol"
 review_model = "gpt-5.6-sol"
